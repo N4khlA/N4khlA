@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="872" height="124" viewBox="0 0 872 124" role="img" aria-label="Recon, Build, Exploit, Detect, Fix, Verify, then back to Recon">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs>
+<style>text{font:600 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle;dominant-baseline:central}</style>
+<rect x="10" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="66.0" y="39.0" fill="#c9d1d9">Recon</text>
+<line x1="122" y1="39.0" x2="156" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="158" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="214.0" y="39.0" fill="#c9d1d9">Build</text>
+<line x1="270" y1="39.0" x2="304" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="306" y="16" width="112" height="46" rx="6" fill="#3b0a0a" stroke="#ff4d4d" stroke-width="1.5"/><text x="362.0" y="39.0" fill="#ffffff">Exploit</text>
+<line x1="418" y1="39.0" x2="452" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="454" y="16" width="112" height="46" rx="6" fill="#0d1117" stroke="#ff4d4d" stroke-width="1.5"/><text x="510.0" y="39.0" fill="#ffffff">Detect</text>
+<line x1="566" y1="39.0" x2="600" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="602" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="658.0" y="39.0" fill="#c9d1d9">Fix</text>
+<line x1="714" y1="39.0" x2="748" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="750" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="806.0" y="39.0" fill="#c9d1d9">Verify</text>
+<path d="M806.0 62 V104 H66.0 V64" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+</svg>

@@ -1,9 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:3b0a0a,100:ff4d4d&height=200&section=header&text=Guerfi%20Ahmed%20Yacine&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Cyber%20Security%20Engineering%20Student%20%C2%B7%20ESI-SBA&descSize=16&descAlignY=58&descAlign=50&animation=fadeIn" width="100%" alt="Guerfi Ahmed Yacine, Cyber Security Engineering Student at ESI-SBA"/>
+<img src="assets/header.svg" width="100%" alt="Guerfi Ahmed Yacine, Cyber Security Engineering Student at ESI-SBA"/>
 
 <div align="center">
 
 <a href="https://n4khla.github.io">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FF4D4D&center=true&vCenter=true&width=640&height=40&lines=I+break+systems+to+learn+how+to+defend+them;Pentest+%C2%B7+AppSec+%C2%B7+Detection+Engineering;Race+conditions%2C+ML+IDS%2C+mobile+static+analysis;Open+to+internships+%E2%80%94+2026%2F27" alt="I break systems to learn how to defend them. Pentest, AppSec, Detection Engineering. Open to internships 2026/27."/>
+  <img src="assets/typing.svg" alt="I break systems to learn how to defend them. Pentest, AppSec, Detection Engineering. Open to internships 2026/27."/>
 </a>
 
 <br/>
@@ -74,9 +74,9 @@ status:      OPEN_TO_INTERNSHIPS  # pentest · AppSec · SOC
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,bash,linux,kali,docker,git&theme=dark&perline=7" alt="Python, TypeScript, Bash, Linux, Kali, Docker, Git"/>
+<img src="assets/icons-lang.svg" alt="Python, TypeScript, Bash, Linux, Kali, Docker, Git"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=fastapi,react,postgres,redis,sqlite,tensorflow,sklearn&theme=dark&perline=7" alt="FastAPI, React, PostgreSQL, Redis, SQLite, TensorFlow, scikit-learn"/>
+<img src="assets/icons-stack.svg" alt="FastAPI, React, PostgreSQL, Redis, SQLite, TensorFlow, scikit-learn"/>
 
 <br/><br/>
 
@@ -94,19 +94,9 @@ status:      OPEN_TO_INTERNSHIPS  # pentest · AppSec · SOC
 
 ## `> ./tradecraft --loop`
 
-```mermaid
-flowchart LR
-    recon["Recon"] --> build["Build"]
-    build --> exploit["Exploit"]
-    exploit --> detect["Detect"]
-    detect --> fix["Fix"]
-    fix --> verify["Verify"]
-    verify -.-> recon
-    classDef hot fill:#3b0a0a,stroke:#ff4d4d,color:#ffffff
-    classDef watch fill:#0d1117,stroke:#ff4d4d,color:#ffffff
-    class exploit hot
-    class detect watch
-```
+<div align="center">
+<img src="assets/tradecraft-loop.svg" width="100%" alt="Recon, Build, Exploit, Detect, Fix, Verify, then back to Recon"/>
+</div>
 
 <br/>
 
@@ -133,4 +123,4 @@ flowchart LR
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d4d,45:3b0a0a,100:0d1117&height=110&section=footer" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt=""/>
