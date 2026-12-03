@@ -8,10 +8,10 @@
 
 <br/>
 
-<a href="https://n4khla.github.io"><img src="https://img.shields.io/badge/Portfolio-n4khla.github.io-ff4d4d?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/guerfi-ahmed-yacine-6831b32b8/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"/></a>
-<a href="mailto:ay.guerfi@esi-sba.dz?subject=Internship%20opportunity"><img src="https://img.shields.io/badge/Email-ay.guerfi%40esi--sba.dz-c9d1d9?style=for-the-badge&logo=protonmail&logoColor=white&labelColor=0d1117" alt="Email"/></a>
-<a href="https://n4khla.github.io/Guerfi_Ahmed_Yacine_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-ff4d4d?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=0d1117" alt="CV (PDF)"/></a>
+<a href="https://n4khla.github.io"><img src="assets/badges/portfolio.svg" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/guerfi-ahmed-yacine-6831b32b8/"><img src="assets/badges/linkedin.svg" alt="LinkedIn"/></a>
+<a href="mailto:ay.guerfi@esi-sba.dz?subject=Internship%20opportunity"><img src="assets/badges/email.svg" alt="Email"/></a>
+<a href="https://n4khla.github.io/Guerfi_Ahmed_Yacine_CV.pdf"><img src="assets/badges/cv.svg" alt="CV (PDF)"/></a>
 
 </div>
 
@@ -44,26 +44,26 @@ status:      OPEN_TO_INTERNSHIPS  # pentest · AppSec · SOC
       <h3><a href="https://github.com/N4khlA/Race_condition_exploiter">Race Condition Exploiter</a></h3>
       <sub><code>OFFENSIVE / WEB</code></sub>
       <p>A full TOCTOU lab: a shop with <b>5 real race bugs</b>, an exploit harness with <b>4 concurrency strategies</b> (incl. HTTP/2 multiplexing), <b>3 detectors</b> and DB-level fixes benchmarked for exploit rate vs latency.</p>
-      <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=009688"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=4169E1"/>
-      <img src="https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=FF4438"/>
-      <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED"/>
+      <img src="assets/badges/fastapi-flat.svg"/>
+      <img src="assets/badges/postgresql-flat.svg"/>
+      <img src="assets/badges/redis-flat.svg"/>
+      <img src="assets/badges/docker-flat.svg"/>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/N4khlA/AI-_threat_hunting">ML Intrusion Detection</a></h3>
       <sub><code>DEFENSIVE / ML</code></sub>
       <p>End-to-end IDS on UNSW-NB15: Random Forest <b>(macro F1 0.948)</b> vs BiLSTM <b>(AUC 0.998)</b> with a McNemar test, FastAPI serving, live monitoring and a retrain guard. <b>49 tests.</b></p>
-      <img src="https://img.shields.io/badge/scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=F7931E"/>
-      <img src="https://img.shields.io/badge/TensorFlow-0d1117?style=flat-square&logo=tensorflow&logoColor=FF6F00"/>
-      <img src="https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=FF4B4B"/>
+      <img src="assets/badges/scikit-flat.svg"/>
+      <img src="assets/badges/tensorflow-flat.svg"/>
+      <img src="assets/badges/streamlit-flat.svg"/>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/N4khlA/MobileApp_SecAnalyzer">masa</a></h3>
       <sub><code>MOBILE APPSEC</code></sub>
       <p>Mobile App Security Analyzer: <b>78 rules</b> across the OWASP Mobile Top 10, hand-written AXML / plist / DEX / ELF / Mach-O parsers, <b>SARIF output</b> and a CI gate. Never drops a file silently: unreadable input is reported and <code>--strict</code> fails the build. <b>67 tests.</b></p>
-      <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776AB"/>
-      <img src="https://img.shields.io/badge/OWASP-0d1117?style=flat-square&logo=owasp&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=2088FF"/>
+      <img src="assets/badges/python-flat.svg"/>
+      <img src="assets/badges/owasp-flat.svg"/>
+      <img src="assets/badges/github-actions-flat.svg"/>
     </td>
   </tr>
 </table>
@@ -80,13 +80,13 @@ status:      OPEN_TO_INTERNSHIPS  # pentest · AppSec · SOC
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Race_Conditions-ff4d4d?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Exploit_Dev-ff4d4d?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Intrusion_Detection-ff4d4d?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/OWASP_Top_10-ff4d4d?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Mobile_Top_10-ff4d4d?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Binary_Hardening-ff4d4d?style=flat-square&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/SARIF-ff4d4d?style=flat-square&labelColor=0d1117"/>
+<img src="assets/badges/race-conditions-flat.svg"/>
+<img src="assets/badges/exploit-dev-flat.svg"/>
+<img src="assets/badges/intrusion-detection-flat.svg"/>
+<img src="assets/badges/owasp-top-10-flat.svg"/>
+<img src="assets/badges/mobile-top-10-flat.svg"/>
+<img src="assets/badges/binary-hardening-flat.svg"/>
+<img src="assets/badges/sarif-flat.svg"/>
 
 </div>
 
