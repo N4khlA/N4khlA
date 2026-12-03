@@ -1,16 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="872" height="124" viewBox="0 0 872 124" role="img" aria-label="Recon, Build, Exploit, Detect, Fix, Verify, then back to Recon">
-<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
 <style>text{font:600 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle;dominant-baseline:central}</style>
-<rect x="10" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="66.0" y="39.0" fill="#c9d1d9">Recon</text>
 <line x1="122" y1="39.0" x2="156" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="158" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="214.0" y="39.0" fill="#c9d1d9">Build</text>
 <line x1="270" y1="39.0" x2="304" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="306" y="16" width="112" height="46" rx="6" fill="#3b0a0a" stroke="#ff4d4d" stroke-width="1.5"/><text x="362.0" y="39.0" fill="#ffffff">Exploit</text>
 <line x1="418" y1="39.0" x2="452" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="454" y="16" width="112" height="46" rx="6" fill="#0d1117" stroke="#ff4d4d" stroke-width="1.5"/><text x="510.0" y="39.0" fill="#ffffff">Detect</text>
 <line x1="566" y1="39.0" x2="600" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="602" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="658.0" y="39.0" fill="#c9d1d9">Fix</text>
 <line x1="714" y1="39.0" x2="748" y2="39.0" stroke="#8b949e" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="750" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/><text x="806.0" y="39.0" fill="#c9d1d9">Verify</text>
-<path d="M806.0 62 V104 H66.0 V64" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<path d="M806.0 62 V104 H66.0 V64" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"><animate attributeName="stroke-dashoffset" from="18" to="0" dur="1.2s" repeatCount="indefinite"/></path>
+<g>
+<circle r="7" fill="#ff4d4d" opacity="0.6" filter="url(#g)"><animateMotion dur="8s" repeatCount="indefinite" path="M66.0 39.0 H806.0 V104 H66.0 V39.0"/></circle>
+<circle r="3.5" fill="#ff4d4d" opacity="1"><animateMotion dur="8s" repeatCount="indefinite" path="M66.0 39.0 H806.0 V104 H66.0 V39.0"/></circle>
+</g>
+<rect x="10" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="10" y="16" width="112" height="46" rx="6" fill="#ff4d4d" fill-opacity="0.12" stroke="#ff4d4d" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.0900;0.9650;1" dur="8s" repeatCount="indefinite"/></rect>
+<text x="66.0" y="39.0" fill="#c9d1d9">Recon</text>
+<rect x="158" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="158" y="16" width="112" height="46" rx="6" fill="#ff4d4d" fill-opacity="0.12" stroke="#ff4d4d" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.0569;0.0919;0.1819;1" dur="8s" repeatCount="indefinite"/></rect>
+<text x="214.0" y="39.0" fill="#c9d1d9">Build</text>
+<rect x="306" y="16" width="112" height="46" rx="6" fill="#3b0a0a" stroke="#ff4d4d" stroke-width="1.5"/>
+<rect x="306" y="16" width="112" height="46" rx="6" fill="#ff4d4d" fill-opacity="0.12" stroke="#ff4d4d" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.1489;0.1839;0.2739;1" dur="8s" repeatCount="indefinite"/></rect>
+<text x="362.0" y="39.0" fill="#ffffff">Exploit</text>
+<rect x="454" y="16" width="112" height="46" rx="6" fill="#0d1117" stroke="#ff4d4d" stroke-width="1.5"/>
+<rect x="454" y="16" width="112" height="46" rx="6" fill="#ff4d4d" fill-opacity="0.12" stroke="#ff4d4d" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.2408;0.2758;0.3658;1" dur="8s" repeatCount="indefinite"/></rect>
+<text x="510.0" y="39.0" fill="#ffffff">Detect</text>
+<rect x="602" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="602" y="16" width="112" height="46" rx="6" fill="#ff4d4d" fill-opacity="0.12" stroke="#ff4d4d" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.3327;0.3677;0.4577;1" dur="8s" repeatCount="indefinite"/></rect>
+<text x="658.0" y="39.0" fill="#c9d1d9">Fix</text>
+<rect x="750" y="16" width="112" height="46" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="750" y="16" width="112" height="46" rx="6" fill="#ff4d4d" fill-opacity="0.12" stroke="#ff4d4d" stroke-width="2.5" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.4246;0.4596;0.5496;1" dur="8s" repeatCount="indefinite"/></rect>
+<text x="806.0" y="39.0" fill="#c9d1d9">Verify</text>
 </svg>
