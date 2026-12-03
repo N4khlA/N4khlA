@@ -96,10 +96,16 @@ status:      OPEN_TO_INTERNSHIPS  # pentest · AppSec · SOC
 
 ```mermaid
 flowchart LR
-    R["Recon"] --> B["Build"] --> X["Exploit"] --> D["Detect"] --> F["Fix"] --> V["Verify"]
-    V -.-> R
-    style X fill:#3b0a0a,stroke:#ff4d4d,color:#ffffff
-    style D fill:#0d1117,stroke:#ff4d4d,color:#ffffff
+    recon["Recon"] --> build["Build"]
+    build --> exploit["Exploit"]
+    exploit --> detect["Detect"]
+    detect --> fix["Fix"]
+    fix --> verify["Verify"]
+    verify -.-> recon
+    classDef hot fill:#3b0a0a,stroke:#ff4d4d,color:#ffffff
+    classDef watch fill:#0d1117,stroke:#ff4d4d,color:#ffffff
+    class exploit hot
+    class detect watch
 ```
 
 <br/>
