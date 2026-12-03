@@ -1,0 +1,40 @@
+name: Refresh README assets
+
+on:
+  schedule:
+    - cron: "41 4 * * 1" # Mondays 04:41 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - assets/sources.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-assets
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Re-download badges, icons and banners
+        run: python3 scripts/refresh_assets.py
+
+      - name: Commit changes, if any
+        run: |
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "assets refreshed"
+          git pull --rebase origin main
+          git push origin HEAD:main
